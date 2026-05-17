@@ -1,0 +1,17 @@
+client_id: saas_demo
+display_name: "Helix Analytics"
+industry: b2b_saas
+voice_namespace: "saas_demo__voice"
+kb_namespace: "saas_demo__kb"
+google_docs_template_id: ""
+
+ai_phrase_threshold: 2
+kl_divergence_threshold: 0.40
+plagiarism_match_threshold: 10
+
+cta_default: "Book a 20-minute walkthrough"
+
+taboo_phrases:
+  - "solution provider"
+  - "world-class"
+  - "best-in-class"

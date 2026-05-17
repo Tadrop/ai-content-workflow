@@ -1,0 +1,17 @@
+client_id: wellness_demo
+display_name: "Soma Wellness Co."
+industry: wellness
+voice_namespace: "wellness_demo__voice"
+kb_namespace: "wellness_demo__kb"
+google_docs_template_id: ""
+
+ai_phrase_threshold: 2
+kl_divergence_threshold: 0.55
+plagiarism_match_threshold: 10
+
+cta_default: "Start your free 7-day reset"
+
+taboo_phrases:
+  - "cure"
+  - "treats disease"
+  - "miracle"

@@ -1,0 +1,17 @@
+client_id: fintech_demo
+display_name: "Apex Financial"
+industry: fintech
+voice_namespace: "fintech_demo__voice"
+kb_namespace: "fintech_demo__kb"
+google_docs_template_id: ""
+
+ai_phrase_threshold: 2
+kl_divergence_threshold: 0.5
+plagiarism_match_threshold: 10
+
+cta_default: "Schedule a portfolio review"
+
+taboo_phrases:
+  - "guaranteed returns"
+  - "risk-free"
+  - "get rich quick"
